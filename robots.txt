@@ -1,1 +1,1 @@
-Sitemap: https://rsota-web.github.io/Website/sitemap.xml
+Sitemap: https://regasota.com/sitemap.xml
